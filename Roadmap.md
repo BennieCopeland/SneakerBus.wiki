@@ -3,3 +3,4 @@
 - [ ] Subscribe to channels
 - [ ] Review messages
 - [ ] Manage validation keys
+- [ ] Export/Import file type options (json/xml/binary)
